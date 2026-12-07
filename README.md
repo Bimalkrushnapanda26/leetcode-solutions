@@ -153,4 +153,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Bimalkrushnapanda26/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
+## String
+|  |
+| ------- |
+| [0006-zigzag-conversion](https://github.com/Bimalkrushnapanda26/leetcode-solutions/tree/master/0006-zigzag-conversion) |
 <!---LeetCode Topics End-->
