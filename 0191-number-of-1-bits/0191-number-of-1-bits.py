@@ -6,4 +6,3 @@ class Solution:
                 count+=1
             n=n//2
         return count
-        
