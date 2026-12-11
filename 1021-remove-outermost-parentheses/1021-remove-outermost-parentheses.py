@@ -7,12 +7,15 @@ class Solution:
         for i in range(len(s)):
             if(s[i]=='('):
                 curr+=1
+                if(curr==1):
+                    continue
+                else:
+                    temp.append(s[i])
             if(s[i]==')'):
                 curr-=1
-            if(curr==0):
-                temp.append(s[start:i+1])
-                start=i+1
-        for i in range(len(temp)):
-            temp[i]=temp[i][1:-1]
+                if(curr==0):
+                    continue
+                else:
+                    temp.append(s[i])
         return "".join(temp)
             
